@@ -19,8 +19,8 @@
                     "id": 886912514,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-28T10:55:48Z",
-                    "open_issues": 111,
+                    "last_commit": "2026-11-30T00:06:59Z",
+                    "open_issues": 103,
                     "owner": "ag2ai",
                     "repo": "ag2",
                     "stars": 5093,
@@ -61,7 +61,7 @@
                     "open_issues": 5,
                     "owner": "ysymyth",
                     "repo": "ReAct",
-                    "stars": 4296,
+                    "stars": 4298,
                     "topics": [
                       "decision-making",
                       "large-language-models",
@@ -109,7 +109,7 @@
                     "open_issues": 8,
                     "owner": "andyz245",
                     "repo": "LanguageAgentTreeSearch",
-                    "stars": 866,
+                    "stars": 867,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T02:16:39.515Z"
@@ -417,10 +417,10 @@
                     "language": "Python",
                     "license": "MIT",
                     "last_commit": "2026-01-21T10:12:33Z",
-                    "open_issues": 169,
+                    "open_issues": 168,
                     "owner": "FoundationAgents",
                     "repo": "MetaGPT",
-                    "stars": 71514,
+                    "stars": 71524,
                     "topics": [
                       "agent",
                       "gpt",
@@ -447,7 +447,7 @@
                     "open_issues": 39,
                     "owner": "OpenBMB",
                     "repo": "AgentVerse",
-                    "stars": 5162,
+                    "stars": 5161,
                     "topics": [
                       "agent",
                       "ai",
@@ -960,10 +960,10 @@
                     "language": "Python",
                     "license": "CC-BY-4.0",
                     "last_commit": "2026-11-12T10:19:36Z",
-                    "open_issues": 1180,
+                    "open_issues": 1179,
                     "owner": "microsoft",
                     "repo": "autogen",
-                    "stars": 61964,
+                    "stars": 61968,
                     "topics": [
                       "agentic",
                       "agentic-agi",
@@ -1241,7 +1241,7 @@
                         "open_issues": 19,
                         "owner": "princeton-nlp",
                         "repo": "WebShop",
-                        "stars": 619,
+                        "stars": 620,
                         "topics": [
                           "decision-making",
                           "language",
@@ -1793,7 +1793,7 @@
                         "open_issues": 688,
                         "owner": "camel-ai",
                         "repo": "camel",
-                        "stars": 18076,
+                        "stars": 18085,
                         "topics": [
                           "agent",
                           "ai-societies",
@@ -1953,10 +1953,10 @@
                         "language": "Python",
                         "license": "MIT",
                         "last_commit": "2025-07-29T13:44:13Z",
-                        "open_issues": 4348,
+                        "open_issues": 4358,
                         "owner": "microsoft",
                         "repo": "JARVIS",
-                        "stars": 25800,
+                        "stars": 25809,
                         "topics": [
                           "deep-learning",
                           "platform",
@@ -2057,7 +2057,7 @@
                         "open_issues": 9,
                         "owner": "SamuelSchmidgall",
                         "repo": "AgentClinic",
-                        "stars": 386,
+                        "stars": 385,
                         "topics": []
                       },
                       "first_seen": "2026-08-29T02:16:39.515Z"
@@ -2078,7 +2078,7 @@
                         "open_issues": 4,
                         "owner": "teshnizi",
                         "repo": "OptiMUS",
-                        "stars": 310,
+                        "stars": 311,
                         "topics": []
                       },
                       "first_seen": "2026-08-29T02:16:39.515Z"
@@ -2216,7 +2216,7 @@
                     "open_issues": 2,
                     "owner": "camel-ai",
                     "repo": "agent-trust",
-                    "stars": 122,
+                    "stars": 121,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T02:16:39.515Z"
@@ -2249,7 +2249,7 @@
                 "open_issues": 148,
                 "owner": "joonspk-research",
                 "repo": "generative_agents",
-                "stars": 22433,
+                "stars": 22437,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:16:39.515Z"
@@ -2574,7 +2574,7 @@
                 "open_issues": 18,
                 "owner": "StonyBrookNLP",
                 "repo": "appworld",
-                "stars": 563,
+                "stars": 564,
                 "topics": [
                   "acl-2024",
                   "ai-agents",
@@ -2757,7 +2757,7 @@
                 "open_issues": 30,
                 "owner": "RUCAIBox",
                 "repo": "LLMSurvey",
-                "stars": 12237,
+                "stars": 12235,
                 "topics": [
                   "chain-of-thought",
                   "chatgpt",
@@ -2790,7 +2790,7 @@
                 "open_issues": 36,
                 "owner": "WooooDyy",
                 "repo": "LLM-Agent-Paper-List",
-                "stars": 8268,
+                "stars": 8266,
                 "topics": [
                   "agent",
                   "large-language-models",
@@ -2817,7 +2817,7 @@
                 "open_issues": 18,
                 "owner": "Paitesanshi",
                 "repo": "LLM-Agent-Survey",
-                "stars": 2911,
+                "stars": 2910,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:16:39.515Z"
@@ -2847,11 +2847,11 @@
                 "id": 614765452,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-29T00:31:04Z",
-                "open_issues": 792,
+                "last_commit": "2026-11-30T01:19:37Z",
+                "open_issues": 796,
                 "owner": "Significant-Gravitas",
                 "repo": "AutoGPT",
-                "stars": 188218,
+                "stars": 188231,
                 "topics": [
                   "agentic-ai",
                   "agents",
@@ -2880,11 +2880,11 @@
                 "id": 552661142,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-28T22:37:30Z",
-                "open_issues": 787,
+                "last_commit": "2026-11-29T08:16:46Z",
+                "open_issues": 791,
                 "owner": "langchain-ai",
                 "repo": "langchain",
-                "stars": 150113,
+                "stars": 150156,
                 "topics": [
                   "agents",
                   "ai",
@@ -2923,10 +2923,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-01-21T10:12:33Z",
-                "open_issues": 169,
+                "open_issues": 168,
                 "owner": "FoundationAgents",
                 "repo": "MetaGPT",
-                "stars": 71514,
+                "stars": 71524,
                 "topics": [
                   "agent",
                   "gpt",
@@ -2953,7 +2953,7 @@
                 "open_issues": 70,
                 "owner": "AntonOsika",
                 "repo": "gpt-engineer",
-                "stars": 54935,
+                "stars": 54932,
                 "topics": [
                   "ai",
                   "autonomous-agent",
@@ -3114,7 +3114,7 @@
                 "open_issues": 80,
                 "owner": "a16z-infra",
                 "repo": "ai-town",
-                "stars": 10876,
+                "stars": 10881,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:16:39.515Z"
@@ -3135,7 +3135,7 @@
                 "open_issues": 39,
                 "owner": "OpenBMB",
                 "repo": "AgentVerse",
-                "stars": 5162,
+                "stars": 5161,
                 "topics": [
                   "agent",
                   "ai",
@@ -3162,7 +3162,7 @@
                 "open_issues": 41,
                 "owner": "101dotxyz",
                 "repo": "GPTeam",
-                "stars": 1724,
+                "stars": 1723,
                 "topics": [
                   "agents",
                   "ai",
@@ -3270,7 +3270,7 @@
             "open_issues": 19,
             "owner": "AGI-Edgerunners",
             "repo": "LLM-Agents-Papers",
-            "stars": 2357,
+            "stars": 2356,
             "topics": [
               "agents",
               "large-language-models",
@@ -3292,11 +3292,11 @@
             "id": 623414622,
             "language": "Python",
             "license": "CC0-1.0",
-            "last_commit": "2026-11-22T06:21:45Z",
-            "open_issues": 143,
+            "last_commit": "2026-11-29T06:59:47Z",
+            "open_issues": 145,
             "owner": "kaushikb11",
             "repo": "awesome-llm-agents",
-            "stars": 1631,
+            "stars": 1630,
             "topics": [
               "agents",
               "langchain",
@@ -3310,7 +3310,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T00:41:14.821Z",
+    "last_updated": "2026-11-30T01:25:34.409Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome things about LLM-powered agents. Papers / Repos / Blogs / ...",
@@ -3322,7 +3322,7 @@
       "open_issues": 72,
       "owner": "hyp1231",
       "repo": "awesome-llm-powered-agent",
-      "stars": 2259,
+      "stars": 2258,
       "topics": [
         "awesome-list",
         "chatgpt",
